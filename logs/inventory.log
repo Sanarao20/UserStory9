@@ -1,0 +1,6 @@
+2026-03-05 12:16:05,378 - WARNING - Invalid date: invalid_date
+2026-03-05 12:16:05,378 - WARNING - Unknown product: P999
+2026-03-05 12:16:05,378 - WARNING - Negative quantity ignored
+2026-03-05 12:51:13,682 - WARNING - Invalid date: invalid_date
+2026-03-05 12:51:13,683 - WARNING - Unknown product: P999
+2026-03-05 12:51:13,683 - WARNING - Negative quantity ignored
